@@ -1,4 +1,6 @@
-# Elysia with Bun runtime
+# elysia-backend
+
+Has CORS and OpenAPI plugins added by default.
 
 ## Getting Started
 To get started with this template, simply paste this command into your terminal:
